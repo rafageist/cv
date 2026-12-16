@@ -40,7 +40,7 @@ JavaScript • TypeScript • React • Vue
 PostgreSQL • PL/pgSQL • MySQL • SQLite
 
 ### Infrastructure & Automation
-Debian/Linux • Docker • OpenTofu • Ansible
+Debian/Linux • Docker • OpenTofu • Ansible • NATS • NodeRED
 
 ### Architecture & Modeling
 UML • BPMN • ArchiMate • SysML
