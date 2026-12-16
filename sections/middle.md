@@ -76,9 +76,3 @@ and management systems. (BASIC, MS-DOS)
 
 [2003]{.year-badge} National High-Performance Computing Contest, La Habana (Pascal)
 :::
-
----
-
-## Languages
-
-Spanish (native), English (professional), Dutch (basic)
