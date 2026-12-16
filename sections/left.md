@@ -25,3 +25,11 @@ Strong foundations in algorithms, mathematics, software modeling, and relational
 ::: {.qr-fixed}
 ![](assets/rafageist-qr.png){.qr}
 :::
+
+---
+
+## Languages
+
+- Spanish (native)
+- English (professional)
+- Dutch (basic)
