@@ -46,6 +46,6 @@ Debian/Linux • Docker • OpenTofu • Ansible
 UML • BPMN • ArchiMate • SysML
 
 ### Testing
-Playwright
+Playwright, Cypress, PHPUnit, pytest, NUnit
 
 [Last updated: {{LAST_UPDATED}}]{.updated-fixed}
