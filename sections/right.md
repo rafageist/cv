@@ -6,6 +6,22 @@
 - Distributed Systems & APIs
 - Data Integrity, Testing & CI/CD
 
+## Open Source Contributions
+
+### Divengine Software Solutions
+Founder and author of open-source libraries,
+frameworks and software engineering tools.
+
+- [divengine.org](https://divengine.org)
+
+## Recognition
+
+### PHP Innovation Awards (PHPClasses.org).
+- [Divengine PHP Nodes](https://www.phpclasses.org/certificate/package/8945.pdf)
+- [Divengine PHP Matrix](https://www.phpclasses.org/certificate/package/13115.pdf)
+- [Divengine PHP Laze](https://www.phpclasses.org/certificate/package/13320.pdf)
+- [Divengine PHP Ajax](https://www.phpclasses.org/certificate/package/8950.pdf)
+
 ## Technology Stack
 
 ### Enterprise Platforms
