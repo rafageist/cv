@@ -26,7 +26,7 @@ workflows in international freight and trade. (React, TypeScript, C#, Xamarin, .
 
 Designed and developed a distributed social platform,
 working on backend services, platform architecture
-and system scalability. (PHP, PostgreSQL, Vue.js)
+and system scalability. (PHP, PostgreSQL, Vue.js, Flutter, Dart)
 :::
 
 ::: {.xp}
