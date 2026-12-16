@@ -8,7 +8,7 @@ Design and development of Odoo-based enterprise applications,
 including business domain modeling, backend architecture, 
 workflows, and system integrations. Focus on transactional 
 integrity, access control, automated testing, and reliable 
-business processes. (Odoo Development, Linux Admin)
+business processes. (Python, Odoo Development, Linux Admin)
 :::
 
 ::: {.xp}
@@ -17,7 +17,7 @@ business processes. (Odoo Development, Linux Admin)
 
 Development of backend services and integrations for warehouse 
 management and logistics software, supporting operational 
-workflows in international freight and trade. (React, Typescript, C#, Xamarin, .NET MAUI) 
+workflows in international freight and trade. (React, TypeScript, C#, Xamarin, .NET MAUI) 
 :::
 
 ::: {.xp}
@@ -56,7 +56,7 @@ Technological University of Havana (C++, Java, PHP, JS, MSSQL, MySQL, PostgreSQL
 
 ::: {.xp}
 [2001-2004]{.year-badge}**High School Diploma, Exact Sciences**  
-V.I. Lenin Pre-University Institute (PASCAL, VB6)
+V.I. Lenin Pre-University Institute (Pascal, VB6)
 :::
 
 ::: {.xp}
@@ -72,9 +72,9 @@ and management systems. (BASIC, MS-DOS)
 ::: {.events}
 [2009]{.year-badge} ACM/ICPC Mexico & Central America Programming Contest (C#)
 
-[2004]{.year-badge} IOI international contest preparation (PASCAL)
+[2004]{.year-badge} IOI international contest preparation (Pascal)
 
-[2003]{.year-badge} National High-Performance Computing Contest, La Habana (PASCAL)
+[2003]{.year-badge} National High-Performance Computing Contest, La Habana (Pascal)
 :::
 
 ---
