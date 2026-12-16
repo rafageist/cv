@@ -56,13 +56,13 @@ Technological University of Havana (C++, Java, PHP, JS, MSSQL, MySQL, PostgreSQL
 
 ::: {.xp}
 [2001-2004]{.year-badge}**High School Diploma, Exact Sciences**  
-V.I. Lenin Pre-University Institute (Pascal, VB6, VBA + Excel + Access)
+V.I. Lenin Pre-University Institute (Pascal, VB6, VBA for Excel & Access)
 :::
 
 ::: {.xp}
 [1997-2000]{.year-badge}**Early Technical Formation**  
 Programming training; built early inventory, database
-and management systems. (Mallard BASIC, CP/M, GW-BASIC, QBASIC, dBase II/III, Pascal, MS-DOS)
+and management systems. (Mallard BASIC, CP/M, GW-BASIC, QBasic, dBase II/III, Pascal, MS-DOS)
 :::
 
 ---
